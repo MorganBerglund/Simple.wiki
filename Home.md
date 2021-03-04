@@ -1,5 +1,7 @@
 # Simple API with CI-CD on Microsoft Azure
 
+Minimum viable product showcase.
+
 The simplest possible API with swagger & swashbuckle under .net5.
 A test project is also included in order to show and trie out simplest possible test.
 
