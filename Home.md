@@ -40,3 +40,10 @@ Publish the release.
 - task: PublishBuildArtifacts@1
   displayName: 'publish artifacts'
 ```
+
+The hosting is closed at the moment for this release. 
+Otherwise it was available on:
+https://morgansimpleapi.azurewebsites.net/WeatherForecast
+
+
+
