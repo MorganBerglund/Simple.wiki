@@ -1,6 +1,9 @@
 # Simple API with CI-CD on Microsoft Azure
 
 
+
+Test and build release.
+
 ``` yml
 trigger:
 - main
@@ -20,6 +23,10 @@ steps:
  
 - script: dotnet build --configuration $(buildconfiguration)
   displayName: 'dotnet build $(buildconfiguration)'
+```
+
+Publish the release.
+``` yml
 
 - task: DotNetCoreCLI@2
   displayName: 'dotnet publish --configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)'
