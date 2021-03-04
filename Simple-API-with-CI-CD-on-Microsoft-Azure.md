@@ -1,4 +1,4 @@
-# Simple API with CI-CD on Microsoft Azure
+# Simple API
 
 Minimum viable product showcase.
 
