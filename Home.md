@@ -1,3 +1,35 @@
 # Simple API with CI-CD on Microsoft Azure
 
 
+``` yml
+trigger:
+- main
+
+pool:
+  vmImage: 'Ubuntu-16.04'
+
+variables:
+  buildConfiguration: 'Release'
+
+steps:
+- task: DotNetCoreCLI@2
+  inputs:
+   command: test
+   projects: '**/*Test/*.csproj'
+   arguments: '--configuration $(buildconfiguration)'
+ 
+- script: dotnet build --configuration $(buildconfiguration)
+  displayName: 'dotnet build $(buildconfiguration)'
+
+- task: DotNetCoreCLI@2
+  displayName: 'dotnet publish --configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)'
+  inputs:
+    command: publish
+    publishWebProjects: false
+    projects: '**/*API/*.csproj'
+    arguments: '--configuration $(BuildConfiguration) --output $(Build.ArtifactStagingDirectory)'
+    zipAfterPublish: true
+
+- task: PublishBuildArtifacts@1
+  displayName: 'publish artifacts'
+```
