@@ -21,3 +21,6 @@ If you already have scaffolding and want to override existing files with new sca
 Or
 
   dotnet ef dbcontext scaffold ... --force
+
+
+some of this can be found at https://www.thecodebuzz.com/efcore-scaffold-dbcontext-commands-orm-net-core/
