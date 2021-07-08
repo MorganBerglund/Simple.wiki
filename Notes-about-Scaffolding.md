@@ -22,5 +22,8 @@ Or
 
   dotnet ef dbcontext scaffold ... --force
 
+Scaffold-DbContext 
+
+“Server=localhost\SQLEXPRESS;Database=master;Trusted_Connection=True;” Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models -Tables “EmployeeDB” -ContextDir Context -Context EmployeeContext
 
 some of this can be found at https://www.thecodebuzz.com/efcore-scaffold-dbcontext-commands-orm-net-core/
